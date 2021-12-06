@@ -1,4 +1,4 @@
-# Estructura:
+# Estructura
 
 `<type>` : `<subject>`
 
@@ -7,7 +7,7 @@
 `<footer>`
 
 
-### Type:
+### Type
 
 
 * feat (new feature)
@@ -16,14 +16,14 @@
 * refactor (refactoring production code)
 * test (adding missing tests, refactoring tests; no production code change)
 
-### Subject:
+### Subject
 
 Breve descripción empezando por un verbo en infinitivo. También es necesario referenciar la issue al final de la forma: "#id_issue"
 
-### Body:
+### Body
 
 Se debe explicar **qué** se ha realizado usando verbos en participio
 
-### Footer:
+### Footer
 
 No es necesario excepto en el último commit de una issue, para cerrarla de la forma: "Closes #id_issue"
